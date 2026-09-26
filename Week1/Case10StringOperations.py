@@ -6,7 +6,7 @@ text = 'geeKs For geEkS'
 # string to upper case
 print("\nConverted String:")
 print(text.upper())
-
+p
 # lower() function to convert
 # string to lower case
 print("\nConverted String:")

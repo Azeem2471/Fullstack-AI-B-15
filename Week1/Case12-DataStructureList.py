@@ -15,6 +15,7 @@ print(type(a[2]))  # str
 print(type(a[4]))  # bool
 
 
+a = [10, 20, 30, 40, 50]
 
 print (" Next  run")
 
@@ -42,6 +43,7 @@ a = []
 
 # Adding 10 to end of list
 a.append(10)  
+a.append(10)
 print("After append(10):", a)  
 
 # Inserting 5 at index 0
