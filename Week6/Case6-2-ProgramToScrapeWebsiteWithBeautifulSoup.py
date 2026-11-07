@@ -4,17 +4,17 @@ import requests
 from bs4 import BeautifulSoup
 import csv
  
-URL = "http://www.values.com/inspirational-quotes"
+URL = "https://www.daraz.pk/catalog/?q=Smart%20Phone"
 r = requests.get(URL)
  
 soup = BeautifulSoup(r.content, 'html5lib')
  
 quotes=[]  # a list to store quotes
  
-table = soup.find('div', attrs = {'id':'all_items'}) 
+table = soup.find('div', attrs = {'id':'block-oi8UcbvGsa'}) 
  
 for row in table.find_all('div',
-                         attrs = {'class':'text-center mb-8'}):
+                         attrs = {'class':'pdp-block pdp-block__main-information-detail'}):
     quote = {}
     quote['theme'] = row.h5.text
     quote['url'] = row.a['href']
